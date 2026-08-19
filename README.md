@@ -1,3 +1,5 @@
+
+
 - Blade (this project) version: **[github.com/nunomaduro/laravel-starter-kit](https://github.com/nunomaduro/laravel-starter-kit)**
 - Inertia & React version: **[github.com/nunomaduro/laravel-starter-kit-inertia-react](https://github.com/nunomaduro/laravel-starter-kit-inertia-react)**
 - Inertia & Vue version: **[github.com/nunomaduro/laravel-starter-kit-inertia-vue](https://github.com/nunomaduro/laravel-starter-kit-inertia-vue)**
@@ -61,7 +63,7 @@ composer dev
 If you plan to use Pest's browser testing capabilities:
 
 ```bash
-bun add playwright
+bun install
 bunx playwright install
 ```
 
